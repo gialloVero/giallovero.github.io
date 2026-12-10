@@ -181,7 +181,10 @@
 									<div class="d-flex justify-content-center align-items-center h-100">
 										<img src="/assets/images/wide_giallo_reaction.png"
 											class="img-fluid mw-100 mh-100"
-											alt="Giallo reaction">
+											alt="Giallo reaction"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 
@@ -268,5 +271,16 @@
 	</footer>
 	<script src="/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 	<script src="/assets/js/fetch_projects.js"></script>
+	<div class="modal fade" id="imageModal" tabindex="-1"
+		aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered modal-xl">
+			<div class="modal-content bg-transparent border-0">
+				<img id="modalImage"
+					src=""
+					class="img-fluid rounded"
+					alt="Enlarged image">
+			</div>
+		</div>
+	</div>
 </body>
 </html>

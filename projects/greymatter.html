@@ -281,7 +281,11 @@
 											alt="Task UI -1"
 											title="Task UI -1"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src"
+											>
 									</div>
 								</div>
 								<!-- Picture 2 -->
@@ -292,7 +296,11 @@
 											alt="Task UI -2"
 											title="Task UI -2"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src"
+											>
 									</div>
 								</div>
 	
@@ -304,7 +312,10 @@
 											alt="Task UI -3"
 											title="Task UI -3"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 								<!-- Picture 4 -->
@@ -315,7 +326,10 @@
 											alt="Task UI -4"
 											title="Task UI -4"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 							</div>
@@ -326,7 +340,10 @@
 						title="Task UI -1"
 						class="img-fluid mt-3"
 						width="800"
-						loading="lazy">
+						loading="lazy"
+						data-bs-toggle="modal"
+						data-bs-target="#imageModal"
+						onclick="document.getElementById('modalImage').src = this.src">
 					</div>
 
 					<div class="col-12 col-md-10 text-center ">
@@ -345,7 +362,10 @@
 											alt="Shop UI -1"
 											title="Shop UI -1"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 								<!-- Picture 2 -->
@@ -356,7 +376,10 @@
 											alt="Shop UI -2"
 											title="Shop UI -2"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 
@@ -368,7 +391,10 @@
 											alt="Shop UI -3"
 											title="Shop UI -3"
 											class="img-fluid"
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 							</div>
@@ -925,5 +951,16 @@ pub(super) mod client_only {
 	<script src="/assets/js/fetch_projects.js"></script>
 	<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
 	<script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-rust.min.js"></script>
+	<div class="modal fade" id="imageModal" tabindex="-1"
+		aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered modal-xl">
+			<div class="modal-content bg-transparent border-0">
+				<img id="modalImage"
+					src=""
+					class="img-fluid rounded"
+					alt="Enlarged image">
+			</div>
+		</div>
+	</div>
 </body>
 </html>

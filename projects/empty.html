@@ -184,7 +184,10 @@
 											title="illustration of the Ship" 
 											width="440"
 											height="365" 
-											loading="lazy">
+											loading="lazy"
+											data-bs-toggle="modal"
+											data-bs-target="#imageModal"
+											onclick="document.getElementById('modalImage').src = this.src">
 									</div>
 								</div>
 								<!-- Picture 2 -->
@@ -262,5 +265,16 @@
 	</footer>
 	<script src="/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 	<script src="/assets/js/fetch_projects.js"></script>
+	<div class="modal fade" id="imageModal" tabindex="-1"
+		aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered modal-xl">
+			<div class="modal-content bg-transparent border-0">
+				<img id="modalImage"
+					src=""
+					class="img-fluid rounded"
+					alt="Enlarged image">
+			</div>
+		</div>
+	</div>
 </body>
 </html>

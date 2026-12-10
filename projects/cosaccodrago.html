@@ -152,7 +152,7 @@
 								data-bs-placeme, a new page">
 								<span style="color: #a4ff70; text-decoration: underline; text-decoration-color: #a4ff70;">
 									<img 
-										src="/assets/images/yugioh.ico"
+										src="/assets/images/Dracossack/yugioh.ico"
 										alt="yugioh"
 										width="26"
 										height="26"
@@ -416,6 +416,8 @@
 		</section> 
 		<section id="body">
 			
+
+			<br><br>
 			<!-- My Learning Goal -->
 			<br>
 			<div class="container mt-4 mt-" style="background-image: url('/assets/images/Progress_Airplane/airplaneProgress_bg2.png'); 
@@ -427,26 +429,41 @@
 				<!-- Title -->
 				<h2 class="agency-bold-font">My Learning Goal</h2>
 
-				<!-- Text -->
-				<div class="col-md-6 text-start">
-					<!-- h3 class="agency-font">Progress</h3 -->
-					<p>With this project, I aim to push my current skills to their limits, 
-					combining 3D, animation, sound design, shaders, and VFX into a fully realized 
-					<span class="text-nowrap">in-engine</span> 
-					experience.
-					</p>
-					
+				<div class="row align-items-center">
+					<!-- Text -->
+					<div class="col-md-8 text-start">
+						<!-- h3 class="agency-font">Progress</h3 -->
+						<p>With this project, I aim to push my current skills to their limits, 
+						combining 3D, animation, sound design, shaders, and VFX into a fully realized 
+						<span class="text-nowrap">in-engine</span> 
+						experience.
+						</p>
+						
 
-					<p>Making this, I will have learned HighPoly/SubD modeling for the first time, 
-						while remaking and studying the original airplane that inspired the creature artwork,
-						alongside being my first model done entirely inside Blender.
-						<br> <br>
-						This is also the first occasion that I will be sound designing a creature of my own creation
-					</p>
+						<p>Making this, I will have learned HighPoly/SubD modeling for the first time, 
+							while remaking and studying the original airplane that inspired the creature artwork,
+							alongside being my first model done entirely inside Blender.
+							<br> <br>
+							This is also the first occasion that I will be sound designing a creature of my own creation
+						</p>
 
-					<br><br>
+						<br><br>
 
-				</div>
+					</div>
+
+					<!-- Image (right) -->
+					<div class="col-md-4 ms-auto d-flex align-items-right justify-content-end">
+						<div class="ratio ratio-4x3 w-100">
+							<img src="/assets/images/Dracossack/cosacc3.webp"
+								class="img-fluid object-fit-contain"
+								alt="Smart smoke"
+								data-bs-toggle="modal"
+								data-bs-target="#imageModal"
+								onclick="document.getElementById('modalImage').src = this.src">
+						</div>
+					</div>
+
+				</div> 
 			</div> 
 
 
@@ -592,5 +609,16 @@
 	</footer>
 	<script src="/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 	<script src="/assets/js/fetch_projects.js"></script>
+	<div class="modal fade" id="imageModal" tabindex="-1"
+		aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered modal-xl">
+			<div class="modal-content bg-transparent border-0">
+				<img id="modalImage"
+					src=""
+					class="img-fluid rounded"
+					alt="Enlarged image">
+			</div>
+		</div>
+	</div>
 </body>
 </html>
